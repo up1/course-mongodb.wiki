@@ -1,4 +1,4 @@
-## Step
+## Step to use [Index](https://www.mongodb.com/docs/manual/indexes/)
 
 ### 1. Generate data for testing
 ```

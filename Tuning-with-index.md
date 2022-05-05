@@ -40,6 +40,8 @@ $db.scores.find({ student: 1234 }).explain("executionStats")
 ```
 $db.scores.createIndex({ student: 1, type: 1 })
 
+$db.scores.getIndexes()
+
 $db.scores.totalIndexSize()
 
 88268800 (bytes)
@@ -48,4 +50,9 @@ $db.scores.totalIndexSize()
 See execution statistic !!
 ```
 $db.scores.find({ student: 1234 }).explain("executionStats")
+```
+
+Delete index
+```
+$db.scores.dropIndex('index_name')
 ```

@@ -39,6 +39,7 @@ $db.scores.find({ student: 1234 }).explain("executionStats")
 ### 3. Create index 
 * student and type with an ascending index
 ```
+$db.scores.createIndex({ student: 1 })
 $db.scores.createIndex({ student: 1, type: 1 })
 
 $db.scores.getIndexes()
